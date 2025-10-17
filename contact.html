@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Pacific Dental Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pacific: {
+                            teal: '#4fb8b0',
+                            navy: '#1a2b3c',
+                            light: '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .contact-hero {
+            background-image: linear-gradient(rgba(26, 43, 60, 0.7), rgba(26, 43, 60, 0.7)), url('http://static.photos/medical/1200x630/25');
+        }
+        .map-container {
+            height: 400px;
+        }
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="font-sans text-pacific-navy">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10" src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo">
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Home</a>
+                        <a href="about.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">About</a>
+                        <a href="services.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Services</a>
+                        <a href="contact.html" class="text-pacific-teal font-medium border-b-2 border-pacific-teal pb-1">Contact</a>
+                        <a href="#" class="bg-pacific-teal text-white px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-pacific-navy focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero bg-cover bg-center text-white py-32 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6">Contact Us</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">We're here to help you achieve your best smile</p>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="contact-card bg-white p-8 rounded-lg shadow-md transition duration-300 text-center">
+                    <div class="text-pacific-teal mb-4 mx-auto w-16 h-16 bg-pacific-teal bg-opacity-10 rounded-full flex items-center justify-center">
+                        <i data-feather="map-pin" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Our Location</h3>
+                    <address class="not-italic text-gray-600">
+                        7090 N Cedar Ave<br>
+                        Fresno, CA 93720<br>
+                        United States
+                    </address>
+                </div>
+                
+                <div class="contact-card bg-white p-8 rounded-lg shadow-md transition duration-300 text-center">
+                    <div class="text-pacific-teal mb-4 mx-auto w-16 h-16 bg-pacific-teal bg-opacity-10 rounded-full flex items-center justify-center">
+                        <i data-feather="phone" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Phone & Email</h3>
+                    <p class="text-gray-600">
+                        <a href="tel:5551234567" class="hover:text-pacific-teal transition">(555) 123-4567</a><br>
+                        <a href="mailto:info@pacificdental.com" class="hover:text-pacific-teal transition">info@pacificdental.com</a>
+                    </p>
+                </div>
+                
+                <div class="contact-card bg-white p-8 rounded-lg shadow-md transition duration-300 text-center">
+                    <div class="text-pacific-teal mb-4 mx-auto w-16 h-16 bg-pacific-teal bg-opacity-10 rounded-full flex items-center justify-center">
+                        <i data-feather="clock" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Office Hours</h3>
+                    <p class="text-gray-600">
+                        Monday-Friday: 8am-6pm<br>
+                        Saturday: 9am-2pm<br>
+                        Sunday: Closed
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <section class="py-0 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="rounded-xl overflow-hidden shadow-xl map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.604240146298!2d-119.78797168471212!3d36.73206997996263!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80945e26d4f5cb43%3A0xe56ff4273de1051!2s7090%20N%20Cedar%20Ave%2C%20Fresno%2C%20CA%2093720%2C%20USA!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-20 px-4 bg-pacific-light">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif text-4xl font-bold mb-6">Ready to Schedule Your Visit?</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Contact us today to book an appointment or ask any questions about our services.</p>
+            <div class="space-x-4">
+                <a href="tel:5551234567" class="bg-pacific-teal text-white px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition inline-flex items-center">
+                    <i data-feather="phone" class="w-5 h-5 mr-2"></i>
+                    Call Us
+                </a>
+                <a href="mailto:info@pacificdental.com" class="border-2 border-pacific-navy text-pacific-navy px-8 py-3 rounded-full font-medium hover:bg-pacific-navy hover:text-white transition inline-flex items-center">
+                    <i data-feather="mail" class="w-5 h-5 mr-2"></i>
+                    Email Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Answers to common questions about our practice</p>
+            </div>
+            
+            <div class="space-y-6">
+                <div class="border-b border-gray-200 pb-6">
+                    <button class="flex justify-between items-center w-full text-left group">
+                        <h3 class="font-serif text-xl font-bold group-hover:text-pacific-teal transition">Do you accept dental insurance?</h3>
+                        <i data-feather="plus" class="text-pacific-teal w-6 h-6 group-hover:rotate-90 transition"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Yes, we accept most major dental insurance plans. Our team will happily verify your benefits and file claims on your behalf. We also offer flexible payment options for patients without insurance.</p>
+                    </div>
+                </div>
+                
+                <div class="border-b border-gray-200 pb-6">
+                    <button class="flex justify-between items-center w-full text-left group">
+                        <h3 class="font-serif text-xl font-bold group-hover:text-pacific-teal transition">What should I bring to my first appointment?</h3>
+                        <i data-feather="plus" class="text-pacific-teal w-6 h-6 group-hover:rotate-90 transition"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Please bring your dental insurance card (if applicable), a photo ID, and any recent dental records or X-rays. New patient forms can be completed online prior to your visit to save time.</p>
+                    </div>
+                </div>
+                
+                <div class="border-b border-gray-200 pb-6">
+                    <button class="flex justify-between items-center w-full text-left group">
+                        <h3 class="font-serif text-xl font-bold group-hover:text-pacific-teal transition">How often should I visit the dentist?</h3>
+                        <i data-feather="plus" class="text-pacific-teal w-6 h-6 group-hover:rotate-90 transition"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>We recommend most patients visit every six months for a cleaning and checkup. However, some patients with specific conditions may need more frequent visits, which we'll discuss during your appointment.</p>
+                    </div>
+                </div>
+                
+                <div class="border-b border-gray-200 pb-6">
+                    <button class="flex justify-between items-center w-full text-left group">
+                        <h3 class="font-serif text-xl font-bold group-hover:text-pacific-teal transition">Do you treat children?</h3>
+                        <i data-feather="plus" class="text-pacific-teal w-6 h-6 group-hover:rotate-90 transition"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>Absolutely! Dr. Lisa Rodriguez specializes in pediatric dentistry, and all our dentists are experienced in working with patients of all ages, from toddlers to seniors.</p>
+                    </div>
+                </div>
+                
+                <div class="border-b border-gray-200 pb-6">
+                    <button class="flex justify-between items-center w-full text-left group">
+                        <h3 class="font-serif text-xl font-bold group-hover:text-pacific-teal transition">What COVID-19 safety measures are in place?</h3>
+                        <i data-feather="plus" class="text-pacific-teal w-6 h-6 group-hover:rotate-90 transition"></i>
+                    </button>
+                    <div class="mt-4 text-gray-600">
+                        <p>We follow all CDC and ADA guidelines for infection control, including enhanced sterilization protocols, air purification systems, and personal protective equipment for our staff.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pacific-navy text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo" class="h-8 mb-4">
+                    <p class="text-gray-300">Providing exceptional dental care to Fresno since 2004. Stanford-trained dentists using the latest technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Cosmetic Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">General Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Orthodontics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Implants</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Contact</h4>
+                    <address class="not-italic text-gray-300">
+                        7090 N Cedar Ave<br>
+                        Fresno, CA 93720<br>
+                        United States<br><br>
+                        Phone: (555) 123-4567<br>
+                        Email: info@pacificdental.com
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Pacific Dental Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // FAQ accordion functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqButtons = document.querySelectorAll('.border-b button');
+            
+            faqButtons.forEach(button => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Initially hide all answers
+                content.style.display = 'none';
+                
+                button.addEventListener('click', () => {
+                    const isExpanded = content.style.display === 'block';
+                    
+                    // Close all other FAQs
+                    document.querySelectorAll('.border-b button').forEach(btn => {
+                        if (btn !== button) {
+                            btn.nextElementSibling.style.display = 'none';
+                            btn.querySelector('i').classList.remove('rotate-90');
+                        }
+                    });
+                    
+                    // Toggle current FAQ
+                    content.style.display = isExpanded ? 'none' : 'block';
+                    
+                    if (isExpanded) {
+                        icon.classList.remove('rotate-90');
+                    } else {
+                        icon.classList.add('rotate-90');
+                    }
+                });
+            });
+            
+            // Animation for contact cards
+            const contactCards = document.querySelectorAll('.contact-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            contactCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'all 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

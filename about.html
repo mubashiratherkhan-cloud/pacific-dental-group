@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Pacific Dental Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pacific: {
+                            teal: '#4fb8b0',
+                            navy: '#1a2b3c',
+                            light: '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .about-hero {
+            background-image: linear-gradient(rgba(26, 43, 60, 0.7), rgba(26, 43, 60, 0.7)), url('http://static.photos/medical/1200x630/12');
+        }
+        .team-card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="font-sans text-pacific-navy">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10" src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo">
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Home</a>
+                        <a href="about.html" class="text-pacific-teal font-medium border-b-2 border-pacific-teal pb-1">About</a>
+                        <a href="#" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Services</a>
+                        <a href="#" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Contact</a>
+                        <a href="#" class="bg-pacific-teal text-white px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-pacific-navy focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero bg-cover bg-center text-white py-32 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6">Our Story</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Committed to excellence in dental care since 2004</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-20 px-4 bg-pacific-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="font-serif text-4xl font-bold mb-6">Pacific Dental Group</h2>
+                    <p class="text-lg mb-6">Founded in 2004 by Dr. Michael Chen and Dr. Sarah Johnson, Pacific Dental Group was born from a shared vision of bringing world-class dental care to the Fresno community. Both Stanford School of Dentistry graduates, our founders wanted to combine academic excellence with compassionate patient care.</p>
+                    <p class="text-lg mb-6">Over the past 19 years, we've grown from a small two-dentist practice to a comprehensive dental center serving thousands of satisfied patients. Our commitment to continuing education ensures we stay at the forefront of dental innovation.</p>
+                    <div class="bg-pacific-navy bg-opacity-5 p-6 rounded-lg border-l-4 border-pacific-teal">
+                        <p class="italic text-lg">"Our mission is simple: to provide exceptional dental care in a comfortable environment, using the latest technology and techniques."</p>
+                        <p class="font-medium mt-4">— Dr. Michael Chen, Founder</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="http://static.photos/medical/640x360/15" alt="Dental clinic interior" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-4">Our Core Values</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">These principles guide everything we do at Pacific Dental Group</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="heart" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Patient-Centered Care</h3>
+                    <p class="text-gray-600">Every treatment plan is tailored to the individual needs and comfort of our patients.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="book-open" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Continued Education</h3>
+                    <p class="text-gray-600">Our team completes 100+ hours of training annually to stay current with advancements.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-sm">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="award" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Clinical Excellence</h3>
+                    <p class="text-gray-600">We adhere to the highest standards of dental practice and sterilization protocols.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 px-4 bg-pacific-navy text-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-4">Meet Our Team</h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">Stanford-trained dentists dedicated to your oral health</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="team-card bg-white bg-opacity-10 rounded-lg overflow-hidden transition duration-300">
+                    <div class="overflow-hidden h-64">
+                        <img src="http://static.photos/people/640x360/1" alt="Dr. Michael Chen" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold">Dr. Michael Chen</h3>
+                        <p class="text-pacific-teal mb-3">Founder & General Dentist</p>
+                        <p class="text-gray-300 text-sm">DDS, Stanford School of Dentistry</p>
+                        <p class="text-gray-300 text-sm">25 years experience</p>
+                    </div>
+                </div>
+                
+                <div class="team-card bg-white bg-opacity-10 rounded-lg overflow-hidden transition duration-300">
+                    <div class="overflow-hidden h-64">
+                        <img src="http://static.photos/people/640x360/2" alt="Dr. Sarah Johnson" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold">Dr. Sarah Johnson</h3>
+                        <p class="text-pacific-teal mb-3">Founder & Orthodontist</p>
+                        <p class="text-gray-300 text-sm">DDS, MS, Stanford School of Dentistry</p>
+                        <p class="text-gray-300 text-sm">22 years experience</p>
+                    </div>
+                </div>
+                
+                <div class="team-card bg-white bg-opacity-10 rounded-lg overflow-hidden transition duration-300">
+                    <div class="overflow-hidden h-64">
+                        <img src="http://static.photos/people/640x360/3" alt="Dr. Robert Kim" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold">Dr. Robert Kim</h3>
+                        <p class="text-pacific-teal mb-3">Periodontist</p>
+                        <p class="text-gray-300 text-sm">DMD, MS, Stanford School of Dentistry</p>
+                        <p class="text-gray-300 text-sm">18 years experience</p>
+                    </div>
+                </div>
+                
+                <div class="team-card bg-white bg-opacity-10 rounded-lg overflow-hidden transition duration-300">
+                    <div class="overflow-hidden h-64">
+                        <img src="http://static.photos/people/640x360/4" alt="Dr. Lisa Rodriguez" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold">Dr. Lisa Rodriguez</h3>
+                        <p class="text-pacific-teal mb-3">Pediatric Dentist</p>
+                        <p class="text-gray-300 text-sm">DDS, Stanford School of Dentistry</p>
+                        <p class="text-gray-300 text-sm">15 years experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="http://static.photos/technology/640x360/7" alt="Dental technology" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div class="md:w-1/2 md:pl-10">
+                    <h2 class="font-serif text-4xl font-bold mb-6">Advanced Dental Technology</h2>
+                    <p class="text-lg mb-6">We invest in the latest equipment to ensure precise diagnostics and comfortable treatments. Our facility features:</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-1"></i>
+                            <span>Digital X-rays with 90% less radiation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-1"></i>
+                            <span>Intraoral scanners for accurate impressions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-1"></i>
+                            <span>Laser dentistry for minimally invasive procedures</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-1"></i>
+                            <span>3D imaging for precise implant placement</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="bg-pacific-teal text-white px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition inline-block">View Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pacific-navy text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo" class="h-8 mb-4">
+                    <p class="text-gray-300">Providing exceptional dental care to Fresno since 2004. Stanford-trained dentists using the latest technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Cosmetic Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">General Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Orthodontics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Implants</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Contact</h4>
+                    <address class="not-italic text-gray-300">
+                        7090 N Cedar Ave<br>
+                        Fresno, CA 93720<br>
+                        United States<br><br>
+                        Phone: (555) 123-4567<br>
+                        Email: info@pacificdental.com
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Pacific Dental Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Pacific Dental Group</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pacific: {
+                            teal: '#4fb8b0',
+                            navy: '#1a2b3c',
+                            light: '#f8fafc',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .services-hero {
+            background-image: linear-gradient(rgba(26, 43, 60, 0.7), rgba(26, 43, 60, 0.7)), url('http://static.photos/medical/1200x630/20');
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .service-detail:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="font-sans text-pacific-navy">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img class="h-10" src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo">
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Home</a>
+                        <a href="about.html" class="text-pacific-navy font-medium hover:text-pacific-teal transition">About</a>
+                        <a href="services.html" class="text-pacific-teal font-medium border-b-2 border-pacific-teal pb-1">Services</a>
+                        <a href="#" class="text-pacific-navy font-medium hover:text-pacific-teal transition">Contact</a>
+                        <a href="#" class="bg-pacific-teal text-white px-6 py-2 rounded-full font-medium hover:bg-opacity-90 transition">Book Appointment</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-pacific-navy focus:outline-none">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="services-hero bg-cover bg-center text-white py-32 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6">Our Services</h1>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Comprehensive dental care for your entire family</p>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-20 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-4">Dental Services</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">From routine cleanings to complex procedures, we offer complete dental care using the latest techniques.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cosmetic Dentistry -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="smile" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Cosmetic Dentistry</h3>
+                    <p class="text-gray-600 mb-4">Enhance your smile with our aesthetic treatments.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Dental Bonding</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Smile Makeover</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Teeth Whitening</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Porcelain Veneers</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- General Dentistry -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="shield" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">General & Family Dentistry</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive care for patients of all ages.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Cleanings & Exams</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Dental Anxiety Care</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Emergency Dental Care</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Sports Mouth Guards</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Orthodontics -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="align-center" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Orthodontics</h3>
+                    <p class="text-gray-600 mb-4">Straighten your teeth with modern alignment solutions.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>ClearCorrect</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Invisalign®</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Invisalign Teen®</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Traditional Braces</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Restorative -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="tool" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Restorative Dentistry</h3>
+                    <p class="text-gray-600 mb-4">Repair and restore damaged teeth to full function.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Fillings</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Bridges</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Crowns</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Root Canal Treatment</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Implant Dentistry -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="anchor" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Implant Dentistry</h3>
+                    <p class="text-gray-600 mb-4">Permanent solutions for missing teeth.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Dental Implant Placement</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Post-Op Instructions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Replacing Missing Teeth</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Implant-Supported Dentures</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Dental Technology -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md transition duration-300">
+                    <div class="text-pacific-teal mb-4">
+                        <i data-feather="cpu" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3">Advanced Dental Technology</h3>
+                    <p class="text-gray-600 mb-4">Cutting-edge tools for precise, comfortable care.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Digital X-Rays</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Intraoral Scanner</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>Laser Dentistry</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check" class="w-4 h-4 text-pacific-teal mr-2 mt-0.5"></i>
+                            <span>3D Imaging</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Services -->
+    <section class="py-20 px-4 bg-pacific-light">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold mb-4">Featured Treatments</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Explore some of our most sought-after dental procedures</p>
+            </div>
+            
+            <div class="space-y-16">
+                <!-- Invisalign -->
+                <div class="service-detail md:flex items-center bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:w-1/2 overflow-hidden">
+                        <img src="http://static.photos/medical/640x360/30" alt="Invisalign treatment" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="md:w-1/2 p-8">
+                        <h3 class="font-serif text-2xl font-bold mb-3">Invisalign® Clear Aligners</h3>
+                        <p class="text-gray-600 mb-6">Achieve a straighter smile without metal braces using our custom clear aligner system. Virtually invisible and removable for eating and cleaning.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Discreet alternative to traditional braces</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Custom-made for your teeth</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Removable for easy cleaning</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-pacific-teal font-medium hover:underline inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Teeth Whitening -->
+                <div class="service-detail md:flex items-center bg-white rounded-lg shadow-md overflow-hidden flex-row-reverse">
+                    <div class="md:w-1/2 overflow-hidden">
+                        <img src="http://static.photos/medical/640x360/31" alt="Teeth whitening" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="md:w-1/2 p-8">
+                        <h3 class="font-serif text-2xl font-bold mb-3">Professional Teeth Whitening</h3>
+                        <p class="text-gray-600 mb-6">Brighten your smile by several shades with our safe and effective whitening treatments. Faster and more dramatic results than store-bought kits.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Up to 8 shades whiter in one visit</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Minimal sensitivity</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Custom take-home kits available</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-pacific-teal font-medium hover:underline inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Dental Implants -->
+                <div class="service-detail md:flex items-center bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="md:w-1/2 overflow-hidden">
+                        <img src="http://static.photos/medical/640x360/32" alt="Dental implants" class="w-full h-full object-cover transition duration-500">
+                    </div>
+                    <div class="md:w-1/2 p-8">
+                        <h3 class="font-serif text-2xl font-bold mb-3">Dental Implants</h3>
+                        <p class="text-gray-600 mb-6">Replace missing teeth with durable, natural-looking implants that function like real teeth. The gold standard for tooth replacement.</p>
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Permanent solution for missing teeth</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Prevents bone loss in the jaw</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-feather="check-circle" class="text-pacific-teal mr-3 mt-0.5"></i>
+                                <span>Restores full chewing function</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-pacific-teal font-medium hover:underline inline-flex items-center">
+                            Learn more
+                            <i data-feather="arrow-right" class="w-4 h-4 ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-gradient-to-r from-pacific-teal to-blue-400 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif text-4xl font-bold mb-6">Have Questions About Our Services?</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto">Our team is happy to explain any procedure and help you choose the right treatment.</p>
+            <div class="space-x-4">
+                <a href="#" class="bg-white text-pacific-navy px-8 py-3 rounded-full font-medium inline-block hover:bg-opacity-90 transition">Contact Us</a>
+                <a href="#" class="border-2 border-white text-white px-8 py-3 rounded-full font-medium inline-block hover:bg-white hover:text-pacific-navy transition">Call (555) 123-4567</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pacific-navy text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://via.placeholder.com/150x50?text=Pacific+Dental" alt="Pacific Dental Group Logo" class="h-8 mb-4">
+                    <p class="text-gray-300">Providing exceptional dental care to Fresno since 2004. Stanford-trained dentists using the latest technology.</p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Cosmetic Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">General Dentistry</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Orthodontics</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Implants</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-4">Contact</h4>
+                    <address class="not-italic text-gray-300">
+                        7090 N Cedar Ave<br>
+                        Fresno, CA 93720<br>
+                        United States<br><br>
+                        Phone: (555) 123-4567<br>
+                        Email: info@pacificdental.com
+                    </address>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Pacific Dental Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Animation for service cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const serviceCards = document.querySelectorAll('.service-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            serviceCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'all 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
